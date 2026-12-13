@@ -29,11 +29,11 @@ window.PROJECTS = {
       },
     ],
     description: [
-      "TokenFlow is a private dashboard for Ollama and DeepSeek usage. Analyse your Local AI usage and DeepSeek balance history without uploading your usage data anywhere.",
+      "TokenFlow is a local-first desktop companion for local AI and frontier API users. Tacks usage, limits, and balances across your local AI engines and supported frontier providers.",
       '<ul class="text-justify"><li><span>&#8226;</span> Built with Rust</li><li><span>&#8226;</span> No telemetry</li><li><span>&#8226;</span> Local Processing</li><li><span>&#8226;</span> Keychain Protection</li></ul>',
       "",
       "Unlike other tools, TokenFlow stays put! TokenFlow is built with Rust for a small footprint (~30 MB after install) and lower memory overhead (~60 MB while running).",
-      "It also uses the system keychain for secure storage of your API keys.",
+      "It also uses the system keychain for secure storage of your credentials.",
     ],
     tags: ["Rust", "Tauri", "Axum", "Tailwind CSS", "Framer Motion"],
   },
